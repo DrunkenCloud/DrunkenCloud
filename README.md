@@ -1,11 +1,3 @@
-### Hi there 👋 My name is Niranjhan SU A little more about me:
-
-- ☕ I like anime and coffee, I particularly love the Fate series.
-- 🌱 I’m currently studying Computer Science at Shiv Nadar University Chennai.
-- 🔭 My main programming languages include Python, Go, C/C++, Java and Javascript/Typescript.
-- 🧐 I like to work on algorithms, backends, servers and automations.
-- 📫 You can reach me on discord @drunkencloud.
-
 <div align="center"> 
   <img 
     src="https://github-readme-stats-drunkencloud.vercel.app/api?username=drunkencloud&rank_icon=percentile&show_icons=true&theme=transparent&show=reviews&count_private=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR"
